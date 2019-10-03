@@ -18,6 +18,16 @@ English: multi-byte
 Microsoft のスタイル: マルチバイト  
 Microsoft のスタイルではない: マルチ バイト
 
+#### ***bar は"バー"の前にスペース
+English: taskbar  
+Microsoft のスタイル: タスク バー  
+Microsoft のスタイルではない: タスクバー
+
+#### "in" や "on" などの副詞を使う複合語はスペースを入れない
+en-US source Japanese target
+English: log on  
+Microsoft のスタイル: ログオン  
+Microsoft のスタイルではない: ログ オン
 
 ### 長音記号
 次の場合、カタカナの単語に長音記号を追加する必要があります。
