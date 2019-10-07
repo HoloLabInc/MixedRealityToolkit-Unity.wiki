@@ -14,12 +14,10 @@
 [翻訳ガイド](./日本語翻訳ガイド) ページにまとめました。
 
 ## DocFx
-​
 - docfx でのドキュメント生成の自動化をしているので feature/mrtk_documentation_ja ブランチが更新されたら、以下のページが更新される  
 <https://hololabinc.github.io/MixedRealityToolkit-Unity/README.html>
 ​
 ### DocFx インストール
-​
 - docfx のインストールは chocolatey を入れて、choco install docfx -y をするのが簡単（windows)
 ​
 <https://chocolatey.org/install>
@@ -32,6 +30,5 @@
 を実行すると、<http://localhost:8080> で手元でドキュメントページをみることができる
 ​
 ## Other
-​
 - 元の英語ドキュメントにおかしなところを見つけたら、本家に Pull Request 送る  
 - 不安な場合は、社内slackの #技術_mrtk で相談
