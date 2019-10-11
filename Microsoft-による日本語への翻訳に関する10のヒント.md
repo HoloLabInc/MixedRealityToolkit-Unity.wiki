@@ -58,8 +58,8 @@ Microsoft 製品は、テクノロジー愛好家や専門家から消費者ま�
 ## 8. カタカナの複合語と長音記号に注意する
 ​
 カタカナが英語の単語に現れる場所にスペースを挿入します。詳細については、[日本語スタイルガイド](https://www.microsoft.com/ja-jp/language/StyleGuides)の「Compounds」セクションを参照してください。一般的なスペースの規則については、ガイドの「Symbols & spaces」セクションを参照してください。
-​
-例
+​  
+例  
 English: error message  
 Microsoft のスタイル: エラー メッセージ  
 Microsoft のスタイルではない: エラーメッセージ
@@ -68,13 +68,14 @@ Microsoft のスタイルではない: エラーメッセージ
 ​
 - 英語の用語に接尾辞 -ar、-er、-or が付いている
 - カタカナの単語は、長音記号を含み、促音や拗音（ッ、ャ、ュ、ョ、ァ、ィ、ゥ）などの小さな文字を除いて4文字未満
-​
-例
+​  
+例  
 English: computer  
 Microsoft のスタイル: コンピューター  
 Microsoft のスタイルではない: コンピュータ
-​
-例
+​  
+
+例  
 English: procedure  
 Microsoft のスタイル: プロシージャ  
 Microsoft のスタイルではない: プロシージャー
@@ -95,9 +96,9 @@ Microsoft のスタイルではない: プロシージャー
 - 変数。
 - 著作権情報： "© 2019 Microsoft Corporation. All rights reserved."
 - ローカライズされていない製品のUIラベルへの参照。 括弧内に仮の翻訳を追加します。 以下の例を参照してください。
-​
-例
-​
+​  
+例  
+​  
 English: The Add/Delete dialog box appears.  
 Microsoft のスタイル: [Add/Delete] (追加/削除) ダイアログ ボックスが表示されます。
 ​
