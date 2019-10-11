@@ -63,7 +63,7 @@ Microsoft 製品は、テクノロジー愛好家や専門家から消費者ま�
 English: error message  
 Microsoft のスタイル: エラー メッセージ  
 Microsoft のスタイルではない: エラーメッセージ
-​
+​  
 次の場合、カタカナの単語に長音記号を追加する必要があります。
 ​
 - 英語の用語に接尾辞 -ar、-er、-or が付いている
@@ -79,7 +79,7 @@ Microsoft のスタイルではない: コンピュータ
 English: procedure  
 Microsoft のスタイル: プロシージャ  
 Microsoft のスタイルではない: プロシージャー
-​
+​  
 規則と例外の詳細については、[日本語スタイルガイド](https://www.microsoft.com/ja-jp/language/StyleGuides)の「Katakana prolonged sound mark」セクションを参照してください。
 ​
 ## 9. 何を英語のままにしておくかを知る
